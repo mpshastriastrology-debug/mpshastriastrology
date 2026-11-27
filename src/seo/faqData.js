@@ -354,7 +354,7 @@ export const CONTACT_FAQS = [
   {
     question: "Where is the MP Shastri Astrology office in Bangalore?",
     answer:
-      "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040. Landmark: opposite the swimming pool in Mahalakshmi Layout. Directions and the Google Map are on this contact page.",
+      "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040. Directions and the Google Map are on this contact page.",
   },
   {
     question: "Can I book an online astrology consultation from outside Bangalore?",
