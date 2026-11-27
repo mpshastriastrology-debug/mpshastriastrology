@@ -77,7 +77,7 @@ export const CONSULTATION_HERO_ALTS = {
 
 export const ABOUT_ALTS = {
   portrait:
-    "Shri MP Shastri — experienced Vedic astrologer and Vastu consultant in Mahalakshmi Layout Bangalore",
+    "Shri MP Shastri — experienced Vedic astrologer and Vastu consultant in Vijayanagar Bangalore",
   whyChoose:
     "Shri MP Shastri reviewing a client natal chart during a private astrology session in Bengaluru",
   experience:

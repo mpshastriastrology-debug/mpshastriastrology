@@ -11,7 +11,7 @@ function Home() {
     <div className="homePage">
       <Seo
         title="Best Astrologer in Bangalore - MP Shastri | Vedic Astrology Expert"
-        description="Shri MP Shastri offers private Vedic astrology and Vastu consultations in Mahalakshmi Layout, Bangalore. Clear chart analysis and practical remedies—in person or online."
+        description="Shri MP Shastri offers private Vedic astrology and Vastu consultations in Vijayanagar, Bangalore. Clear chart analysis and practical remedies—in person or online."
         path="/"
         faqs={HOME_FAQS}
       />

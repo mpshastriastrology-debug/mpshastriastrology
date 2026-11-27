@@ -31,7 +31,7 @@ function Contact() {
           <Reveal className="contactInfo" animation="fade-right">
             <p className="contactTag">✦ OFFICE HEADQUARTERS</p>
             <h1>Vedic Consultation Center in Bengaluru</h1>
-            <h2>Visit Shri MP Shastri — Mahalakshmi Layout, Bangalore</h2>
+            <h2>Visit Shri MP Shastri — Vijayanagara, Bangalore</h2>
             <p className="contactText">
               {CONTACT_LEAD_PARAGRAPH}
             </p>
@@ -42,7 +42,7 @@ function Contact() {
                 <div>
                   <h3>Office Address</h3>
                   <p>
-                    607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmipuram Layout, Mahalakshmi Layout, Bengaluru, Karnataka 560086
+                    4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040
                   </p>
                 </div>
               </div>

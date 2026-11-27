@@ -3,7 +3,7 @@ import { BENGALURU_SERVICE_AREAS, LOCALITY_SEO_PARAGRAPH } from "./localAreas.js
 export const HOME_H1 = "Best Astrologer in Bangalore | MP Shastri Astrology";
 
 export const HOME_INTRO_PARAGRAPHS = [
-  "Shri MP Shastri is a trusted Vedic astrologer in Bangalore, with a consultation office in Mahalakshmi Layout. For more than seventeen years, families, professionals, and business owners across Karnataka and India have turned to him for clear answers on marriage timing, career direction, financial stability, health patterns, and residential energy balance. Every session begins with accurate birth chart calculation or an on-site Vastu assessment, followed by practical remedies you can apply without unnecessary fear or superstition.",
+  "Shri MP Shastri is a trusted Vedic astrologer in Bangalore, with a consultation office in Vijayanagar. For more than seventeen years, families, professionals, and business owners across Karnataka and India have turned to him for clear answers on marriage timing, career direction, financial stability, health patterns, and residential energy balance. Every session begins with accurate birth chart calculation or an on-site Vastu assessment, followed by practical remedies you can apply without unnecessary fear or superstition.",
   "Whether you visit the consultation center in North Bangalore or book a phone or video session from another city, you receive the same methodical analysis rooted in classical Jyotish and Vastu Shastra texts. Sessions are private, unhurried, and focused on actionable guidance—not vague predictions.",
 ];
 
@@ -16,7 +16,7 @@ export const HOME_CONSULTATION_AVAILABILITY = {
       label: "In-person",
       title: "Visit our Bangalore office",
       text:
-        "Meet Shri MP Shastri at the consultation center in Mahalakshmi Layout for horoscope readings, Kundali matching, and Vastu discussions. On-site Vastu walkthroughs can be arranged when needed.",
+        "Meet Shri MP Shastri at the consultation center in Vijayanagar for horoscope readings, Kundali matching, and Vastu discussions. On-site Vastu walkthroughs can be arranged when needed.",
       link: { to: "/contact", label: "Office address & directions" },
     },
     {
@@ -56,7 +56,7 @@ export const HOME_SERVICES_SECTION = {
 export const HOME_LOCAL_SECTION = {
   title: "Serving Bengaluru and Clients Across India",
   paragraphs: [
-    `The consultation office at Mahalakshmi Layout welcomes clients from ${BENGALURU_SERVICE_AREAS.join(", ")}, and surrounding North Bangalore neighborhoods. Many visitors combine an in-person session with a short Vastu walkthrough of their nearby home or shop.`,
+    `The consultation office at Vijayanagar welcomes clients from ${BENGALURU_SERVICE_AREAS.join(", ")}, and surrounding North Bangalore neighborhoods. Many visitors combine an in-person session with a short Vastu walkthrough of their nearby home or shop.`,
     LOCALITY_SEO_PARAGRAPH,
     "Online consultations via WhatsApp, phone, or video call serve clients in Mysuru, Mangalore, Hubballi, Hyderabad, Chennai, Mumbai, Delhi, and Indian communities abroad. Birth time and place are verified at the start of every remote session so chart accuracy matches an office visit.",
   ],
@@ -84,7 +84,7 @@ export const HOME_PROCESS_SECTION = {
     ["Receive a Clear Action Plan", "Leave with prioritized remedies, favorable dates where relevant, and optional follow-up timing so you know when to revisit your chart or layout."],
   ],
   closing:
-    "Ready to begin? Call +91 80732 58799, message on WhatsApp, or use our contact page to request an appointment at the Mahalakshmi Layout office or online.",
+    "Ready to begin? Call +91 80732 58799, message on WhatsApp, or use our contact page to request an appointment at the Vijayanagar office or online.",
 };
 
 export const HOME_PRERENDER_INTRO = HOME_INTRO_PARAGRAPHS.join(" ");

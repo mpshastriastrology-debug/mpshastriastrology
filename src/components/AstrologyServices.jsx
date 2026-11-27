@@ -31,7 +31,7 @@ function Astrologyservices({ seo = true, showIntro = false }) {
       {(seo || showIntro) && (
         <Reveal className="astroServicesIntro" animation="fade-up">
           <p>
-            Shri MP Shastri offers specialized consultations from Mahalakshmi Layout,
+            Shri MP Shastri offers specialized consultations from Vijayanagar,
             Bengaluru. Each card below links to a dedicated page with full details on scope,
             process, and booking—in person at the office or online for clients across Karnataka,
             India, and abroad.

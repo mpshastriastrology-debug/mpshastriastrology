@@ -51,13 +51,12 @@
   max-width: 660px;
   min-width: 320px;
   opacity: 0.75;
-  animation: rotateChakra 55s linear infinite;
   filter: drop-shadow(0 0 35px rgba(255, 211, 105, 0.3));
+  transition: transform 0.3s ease;
 }
 
-@keyframes rotateChakra {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+.heroChakraWheel:hover {
+  transform: rotate(15deg);
 }
 
 /* Hero text — left side */
@@ -83,9 +82,7 @@
   border-radius: 40px;
   color: #ffd369;
   margin-bottom: 30px;
-  background: rgba(92, 10, 10, 0.35);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(92, 10, 10, 0.6);
 }
 
 .heroContent h1 {
@@ -156,10 +153,8 @@
 }
 
 .statCard {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   padding: 22px 28px;
   border-radius: 20px;
   min-width: 180px;
@@ -198,8 +193,7 @@
   position: absolute;
   width: 450px;
   height: 450px;
-  background: radial-gradient(rgba(255, 211, 105, 0.35), transparent);
-  filter: blur(80px);
+  background: radial-gradient(rgba(255, 211, 105, 0.25), transparent 70%);
   top: 50%;
   left: 50%; /* Adjusted alignment metrics to anchor cleanly beneath the portrait */
   transform: translate(-50%, -50%);
@@ -238,9 +232,7 @@
   margin-top: 20px;
   padding: 14px 28px;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.12);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.15);
   text-decoration: none;
   color: #fff;
   border: 1px solid rgba(212, 175, 55, 0.35);

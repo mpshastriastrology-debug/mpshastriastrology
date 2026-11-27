@@ -36,13 +36,11 @@ function Hero() {
         <div className="mobileVideo">
           <video
             className="mobileHeroVideo"
-            autoPlay
             muted
             loop
             playsInline
             poster={HERO_POSTER}
-            preload="metadata"
-            fetchPriority="high"
+            preload="none"
             aria-label="Vedic astrology guidance video"
           >
             <source src={HERO_VIDEO} type="video/mp4" />
@@ -53,7 +51,7 @@ function Hero() {
 
         <p>
           Find clarity on marriage, career, and home Vastu. Book an astrology consultation in Bangalore
-          at our Mahalakshmi Layout office, or connect online from anywhere in India—same careful chart
+          at our Vijayanagar office, or connect online from anywhere in India—same careful chart
           work and practical remedies either way.
         </p>
 

@@ -81,7 +81,7 @@ const SESSION_INCLUDES = [
   ],
   [
     "Online or in-person options",
-    "Phone, video, or visit the Mahalakshmi Layout office in Bengaluru. Same chart accuracy either way.",
+    "Phone, video, or visit the Vijayanagar office in Bengaluru. Same chart accuracy either way.",
   ],
 ];
 
@@ -186,7 +186,7 @@ function QuoraConsultation() {
         </section>
 
         <div className="quoraTrustStrip" aria-label="Trust highlights">
-          <span><MapPin size={16} strokeWidth={2} aria-hidden="true" /> Mahalakshmi Layout, Bengaluru</span>
+          <span><MapPin size={16} strokeWidth={2} aria-hidden="true" /> Vijayanagar, Bengaluru</span>
           <span><Phone size={16} strokeWidth={2} aria-hidden="true" /> +91 80732 58799</span>
           <span><Globe size={16} strokeWidth={2} aria-hidden="true" /> Online &amp; in-person sessions</span>
           <span><ShieldCheck size={16} strokeWidth={2} aria-hidden="true" /> Private &amp; confidential</span>

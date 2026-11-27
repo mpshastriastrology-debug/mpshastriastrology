@@ -339,9 +339,8 @@
   display: flex;
   gap: 10px;
   padding: 12px 14px calc(12px + env(safe-area-inset-bottom, 0px));
-  background: rgba(255, 253, 248, 0.96);
+  background: rgba(255, 253, 248, 0.98);
   border-top: 1px solid #e8d4a8;
-  backdrop-filter: blur(8px);
   box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.08);
 }
 

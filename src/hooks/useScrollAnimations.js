@@ -15,12 +15,13 @@ export function useScrollAnimations() {
           if (cancelled) return;
 
           AOS.init({
-            duration: 900,
+            duration: 600,
             once: true,
-            offset: 80,
+            offset: 100,
             easing: "ease-out-cubic",
             mirror: false,
             disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+            throttleDelay: 99,
           });
           window.AOS = AOS;
         }
@@ -28,9 +29,9 @@ export function useScrollAnimations() {
     };
 
     if ("requestIdleCallback" in window) {
-      window.requestIdleCallback(initAos, { timeout: 2500 });
+      window.requestIdleCallback(initAos, { timeout: 3000 });
     } else {
-      window.setTimeout(initAos, 1200);
+      window.setTimeout(initAos, 1500);
     }
 
     return () => {

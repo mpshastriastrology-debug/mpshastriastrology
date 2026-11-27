@@ -11,7 +11,7 @@ function VastuExpert() {
     <>
       <Seo
         title="Vastu Consultant in Bangalore | Expert Vastu Shastra | MP Shastri"
-        description="Consult Shri MP Shastri, a Vastu consultant in Bangalore for home, office, and factory audits. Practical Vastu remedies without demolition in Mahalakshmi Layout."
+        description="Consult Shri MP Shastri, a Vastu consultant in Bangalore for home, office, and factory audits. Practical Vastu remedies without demolition in Vijayanagar."
         path="/vastu-expert"
         faqs={VASTU_EXPERT_FAQS}
       />
@@ -22,9 +22,9 @@ function VastuExpert() {
             <span className="vastuBadge">
               ✦ SCIENTIFIC &amp; TRADITIONAL ELEMENTAL ALIGNMENT
             </span>
-            <h1>Vastu Expert in Bangalore — Mahalakshmi Layout</h1>
+            <h1>Vastu Expert in Bangalore — Vijayanagar</h1>
             <p>
-              Shri MP Shastri is a Vastu Shastra expert based in Mahalakshmi Layout, Bengaluru, offering calculation-driven assessments for homes, commercial offices, industrial plants, and raw plots across Bangalore and Karnataka.
+              Shri MP Shastri is a Vastu Shastra expert based in Vijayanagar, Bengaluru, offering calculation-driven assessments for homes, commercial offices, industrial plants, and raw plots across Bangalore and Karnataka.
             </p>
             <p>
               On-site Vastu visits are available across {BENGALURU_SERVICE_AREAS.slice(0, 5).join(", ")}, and surrounding Bengaluru neighborhoods.

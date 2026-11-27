@@ -13,7 +13,7 @@ const CONTACT = {
   whatsapp: "https://wa.me/918073258799",
   email: "mpshastriastrology@gmail.com",
   address:
-    "607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmi Layout, Bengaluru, Karnataka 560086",
+    "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040",
   hours: "9:00 AM – 9:00 PM, all days",
 };
 

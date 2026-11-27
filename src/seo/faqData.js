@@ -2,7 +2,7 @@ export const HOME_FAQS = [
   {
     question: "Who is the best astrologer in Bangalore for Vedic astrology?",
     answer:
-      "Shri MP Shastri offers authentic Vedic astrology consultations in Bangalore at Mahalakshmi Layout, with accurate birth chart analysis, Kundali matching, career guidance, and practical remedies for clients across Karnataka and India.",
+      "Shri MP Shastri offers authentic Vedic astrology consultations in Bangalore at 4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040, with accurate birth chart analysis, Kundali matching, career guidance, and practical remedies for clients across Karnataka and India.",
   },
   {
     question: "Are online astrology consultations as accurate as in-person visits in Bangalore?",
@@ -27,7 +27,7 @@ export const HOME_FAQS = [
   {
     question: "Where is the MP Shastri astrology office located in Bengaluru?",
     answer:
-      "The consultation center is at Mahalakshmi Layout, Bengaluru (Bangalore), near Rajajinagar and Malleshwaram. Clients from North Bangalore often visit in person; others across Karnataka and India book secure online sessions.",
+      "The consultation center is at Vijayanagar, Bengaluru (Bangalore), near Rajajinagar and Malleshwaram. Clients from North Bangalore often visit in person; others across Karnataka and India book secure online sessions.",
   },
   {
     question: "How do I book an appointment with Shri MP Shastri?",
@@ -155,7 +155,7 @@ export const BANGALORE_ASTROLOGER_FAQS = [
   {
     question: "Why choose MP Shastri as your astrologer in Bangalore?",
     answer:
-      "Shri MP Shastri combines traditional Vedic calculation methods with practical guidance for career, marriage, finance, and health. The Bangalore office in Mahalakshmi Layout serves local and online clients with confidential consultations.",
+      "Shri MP Shastri combines traditional Vedic calculation methods with practical guidance for career, marriage, finance, and health. The Bangalore office in Vijayanagar serves local and online clients with confidential consultations.",
   },
   {
     question: "What astrology services are available in Bangalore?",
@@ -170,7 +170,7 @@ export const BANGALORE_ASTROLOGER_FAQS = [
   {
     question: "Is MP Shastri Astrology near me in Bangalore?",
     answer:
-      "The consultation center is at 607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmi Layout, Bengaluru, Karnataka 560086—easily accessible for clients across Bangalore.",
+      "The consultation center is at 4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040—easily accessible for clients across Bangalore.",
   },
 ];
 
@@ -229,7 +229,7 @@ export const SERVICES_FAQS = [
   {
     question: "Are all services available online as well as in person?",
     answer:
-      "Yes. Most astrology and Vastu consultations are available through secure phone or video sessions across India and abroad, with in-person appointments at the Bangalore office in Mahalakshmi Layout.",
+      "Yes. Most astrology and Vastu consultations are available through secure phone or video sessions across India and abroad, with in-person appointments at the Bangalore office in Vijayanagar.",
   },
   {
     question: "How do I book a service appointment with MP Shastri?",
@@ -252,7 +252,7 @@ export const ASTROLOGY_SERVICES_FAQS = [
   {
     question: "Are these astrology services available online outside Bangalore?",
     answer:
-      "Yes. Every service listed on this page is available via phone or video across Karnataka, India, and abroad. In-person sessions are also offered at the Mahalakshmi Layout office in Bengaluru.",
+      "Yes. Every service listed on this page is available via phone or video across Karnataka, India, and abroad. In-person sessions are also offered at the Vijayanagar office in Bengaluru.",
   },
   {
     question: "How do I book a specific astrology service with MP Shastri?",
@@ -316,7 +316,7 @@ export const QUORA_CONSULTATION_FAQS = [
   {
     question: "Is online consultation as accurate as visiting the Bangalore office?",
     answer:
-      "Yes. Vedic chart calculation uses your birth data, not your physical location. Phone and video sessions with Shri MP Shastri are as accurate as in-person consultations at Mahalakshmi Layout.",
+      "Yes. Vedic chart calculation uses your birth data, not your physical location. Phone and video sessions with Shri MP Shastri are as accurate as in-person consultations at Vijayanagar.",
   },
   {
     question: "What problems can I ask about in one session?",
@@ -336,7 +336,7 @@ export const QUORA_CONSULTATION_FAQS = [
   {
     question: "Where is the MP Shastri office in Bangalore?",
     answer:
-      "607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmi Layout, Bengaluru, Karnataka 560086. In-person and online appointments are available daily from 9 AM to 9 PM IST.",
+      "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040. In-person and online appointments are available daily from 9 AM to 9 PM IST.",
   },
 ];
 
@@ -344,7 +344,7 @@ export const CONTACT_FAQS = [
   {
     question: "How do I book an astrology or Vastu consultation in Bangalore?",
     answer:
-      "Call +91 80732 58799 or WhatsApp the same number. The team will confirm your preferred date for an in-person visit at the Mahalakshmi Layout office or an online session.",
+      "Call +91 80732 58799 or WhatsApp the same number. The team will confirm your preferred date for an in-person visit at the Vijayanagar office or an online session.",
   },
   {
     question: "What are the consultation hours at MP Shastri Astrology?",
@@ -354,7 +354,7 @@ export const CONTACT_FAQS = [
   {
     question: "Where is the MP Shastri Astrology office in Bangalore?",
     answer:
-      "607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmi Layout, Bengaluru, Karnataka 560086. Landmark: opposite the swimming pool in Mahalakshmi Layout. Directions and the Google Map are on this contact page.",
+      "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar, Bengaluru, Karnataka 560040. Landmark: opposite the swimming pool in Mahalakshmi Layout. Directions and the Google Map are on this contact page.",
   },
   {
     question: "Can I book an online astrology consultation from outside Bangalore?",
@@ -364,6 +364,6 @@ export const CONTACT_FAQS = [
   {
     question: "How do I reach the office from Rajajinagar, Malleshwaram, or North Bangalore?",
     answer:
-      "The consultation center is in Mahalakshmi Layout, Bengaluru—convenient from Rajajinagar, Malleshwaram, Vijayanagar, Yeshwanthpur, and surrounding North Bangalore areas. Use the Google Map on this page or call +91 80732 58799 for directions.",
+      "The consultation center is in Vijayanagar, Bengaluru—convenient from Rajajinagar, Malleshwaram, Vijayanagar, Yeshwanthpur, and surrounding North Bangalore areas. Use the Google Map on this page or call +91 80732 58799 for directions.",
   },
 ];

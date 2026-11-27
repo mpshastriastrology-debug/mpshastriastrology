@@ -39,7 +39,7 @@ function Footer() {
           <div className="footerItem">
             <FaMapMarkerAlt aria-hidden="true" />
             <span>
-              Mahalakshmi, Bangalore, Karnataka, India
+              Vijayanagar, Bangalore, Karnataka, India
             </span>
           </div>
         </Reveal>

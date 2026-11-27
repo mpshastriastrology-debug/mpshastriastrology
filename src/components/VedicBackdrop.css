@@ -55,7 +55,6 @@
   background-repeat: no-repeat;
   background-position: center;
   opacity: 0.06;
-  filter: sepia(0.3) saturate(1.2);
 }
 
 .vedicBackdropDeityLeft {

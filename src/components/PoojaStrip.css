@@ -67,7 +67,6 @@
   border-radius: 50%;
   object-fit: contain;
   opacity: 0.9;
-  filter: drop-shadow(0 0 6px rgba(255, 211, 105, 0.4));
 }
 
 @media (max-width: 992px) {

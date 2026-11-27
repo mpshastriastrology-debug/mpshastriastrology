@@ -49,7 +49,7 @@ const homeSeoText = [
 const faqText = HOME_FAQS.map((f) => `${f.question} ${f.answer}`).join(" ");
 
 const astroIntro =
-  "Shri MP Shastri offers specialized Vedic astrology and Vastu consultations from Mahalakshmi Layout, Bengaluru. Explore horoscope reading, career timing, Kundali matching, financial remedies, relationship guidance, family harmony, business planning, residential and commercial Vastu, numerology, foreign settlement, and health patterns. Each card below links to a detailed consultation page. Sessions are available in person at the Bengaluru office or online via phone and video for clients across Karnataka, India, and abroad.";
+  "Shri MP Shastri offers specialized Vedic astrology and Vastu consultations from Vijayanagar, Bengaluru. Explore horoscope reading, career timing, Kundali matching, financial remedies, relationship guidance, family harmony, business planning, residential and commercial Vastu, numerology, foreign settlement, and health patterns. Each card below links to a detailed consultation page. Sessions are available in person at the Bengaluru office or online via phone and video for clients across Karnataka, India, and abroad.";
 
 const sections = {
   Hero: countWords(stripJsx(hero)),

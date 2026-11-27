@@ -12,10 +12,10 @@ export const GEO_LNG = 77.5447832;
 
 export const OFFICE_ADDRESS = {
   "@type": "PostalAddress",
-  streetAddress: "607, 2nd Cross Rd, opp. Swimming Pool, Mahalakshmi Layout",
+  streetAddress: "4th Main Rd, Govindaraja Nagar Ward, Govindaraja Nagar, Vijayanagar",
   addressLocality: "Bengaluru",
   addressRegion: "Karnataka",
-  postalCode: "560086",
+  postalCode: "560040",
   addressCountry: "IN",
 };
 

@@ -28,7 +28,7 @@ function AstrologerInBangalore() {
               Shri MP Shastri provides meticulous birth chart investigations, definitive relationship timelines, career trajectory forecasts, and structural energy analyses for corporate professionals and families across Karnataka.
             </p>
             <p className="bangaloreLocality">
-              Serving clients from {BENGALURU_SERVICE_AREAS.slice(0, 6).join(", ")}, and all of Bengaluru (Bangalore) with in-person sessions at Mahalakshmi Layout or secure online consultations.
+              Serving clients from {BENGALURU_SERVICE_AREAS.slice(0, 6).join(", ")}, and all of Bengaluru (Bangalore) with in-person sessions at Vijayanagar or secure online consultations.
             </p>
 
             <div className="bangaloreButtons">

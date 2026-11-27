@@ -17,7 +17,7 @@ const STATIC_ROUTE_META = {
   "/": {
     title: "Best Astrologer in Bangalore - MP Shastri | Vedic Astrology Expert",
     description:
-      "Shri MP Shastri offers private Vedic astrology and Vastu consultations in Mahalakshmi Layout, Bangalore. Clear chart analysis and practical remedies—in person or online.",
+      "Shri MP Shastri offers private Vedic astrology and Vastu consultations in Vijayanagar, Bangalore. Clear chart analysis and practical remedies—in person or online.",
     h1: HOME_H1,
     intro: HOME_PRERENDER_INTRO,
   },
@@ -84,8 +84,8 @@ const STATIC_ROUTE_META = {
   "/vastu-expert": {
     title: "Vastu Consultant in Bangalore | Expert Vastu Shastra | MP Shastri",
     description:
-      "Consult Shri MP Shastri, a Vastu consultant in Bangalore for home, office, and factory audits. Practical Vastu remedies without demolition in Mahalakshmi Layout.",
-    h1: "Vastu Expert in Bangalore — Mahalakshmi Layout",
+      "Consult Shri MP Shastri, a Vastu consultant in Bangalore for home, office, and factory audits. Practical Vastu remedies without demolition in Vijayanagar.",
+    h1: "Vastu Expert in Bangalore — Vijayanagar",
   },
   "/astrologyservices": {
     title: "Vedic Astrology Services in Bangalore | MP Shastri",
@@ -93,7 +93,7 @@ const STATIC_ROUTE_META = {
       "Browse Vedic astrology services including horoscope reading, career astrology, marriage matching, financial solutions, and Vastu consultation with Shri MP Shastri.",
     h1: "Comprehensive Vedic Astrology & Vastu Consultations in Bangalore",
     intro:
-      "Shri MP Shastri offers specialized Vedic astrology and Vastu consultations from Mahalakshmi Layout, Bengaluru. Each service below links to a dedicated page with detailed guidance on horoscope reading, career timing, Kundali matching, financial remedies, relationship support, family harmony, business planning, residential and commercial Vastu, numerology, foreign settlement, and health patterns. Sessions are available in person at the Bengaluru office or online via phone and video for clients across Karnataka, India, and abroad.",
+      "Shri MP Shastri offers specialized Vedic astrology and Vastu consultations from Vijayanagar, Bengaluru. Each service below links to a dedicated page with detailed guidance on horoscope reading, career timing, Kundali matching, financial remedies, relationship support, family harmony, business planning, residential and commercial Vastu, numerology, foreign settlement, and health patterns. Sessions are available in person at the Bengaluru office or online via phone and video for clients across Karnataka, India, and abroad.",
   },
   "/consultation": {
     title: "Vedic Astrology Consultations in Bangalore | MP Shastri",
@@ -107,7 +107,7 @@ const STATIC_ROUTE_META = {
       "Personal Vedic astrology consultation with Shri MP Shastri in Bangalore. Marriage, career, love, finance, Vastu and remedies. Call or WhatsApp +91 80732 58799.",
     h1: "Get Clear Answers to Your Life Questions",
     intro:
-      "Marriage stuck? Career confused? Relationship pain? Speak with Shri MP Shastri, an experienced Vedic astrologer and Vastu consultant in Mahalakshmi Layout, Bengaluru. Book online or in-person via WhatsApp or phone at +91 80732 58799.",
+      "Marriage stuck? Career confused? Relationship pain? Speak with Shri MP Shastri, an experienced Vedic astrologer and Vastu consultant in Vijayanagar, Bengaluru. Book online or in-person via WhatsApp or phone at +91 80732 58799.",
   },
 };
 

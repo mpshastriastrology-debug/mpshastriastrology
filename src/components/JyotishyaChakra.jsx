@@ -51,9 +51,6 @@ export default function JyotishyaChakra({ className = "" }) {
           <stop offset="50%" stopColor="#ffd369" />
           <stop offset="100%" stopColor="#b8860b" />
         </linearGradient>
-        <filter id={`textGlow-${uid}`}>
-          <feDropShadow dx="0" dy="0" stdDeviation="2" floodColor="#1a0303" floodOpacity="0.9" />
-        </filter>
       </defs>
 
       <circle cx={cx} cy={cy} r="255" fill={`url(#chakraGlow-${uid})`} />
@@ -89,7 +86,7 @@ export default function JyotishyaChakra({ className = "" }) {
               fontSize="22"
               textAnchor="middle"
               dominantBaseline="middle"
-              filter={`url(#textGlow-${uid})`}
+              
               transform={`rotate(${rot}, ${symX}, ${symY})`}
             >
               {rashi.symbol}
@@ -104,7 +101,7 @@ export default function JyotishyaChakra({ className = "" }) {
               textAnchor="middle"
               dominantBaseline="middle"
               letterSpacing="0.5"
-              filter={`url(#textGlow-${uid})`}
+              
               transform={`rotate(${rot}, ${nameX}, ${nameY})`}
             >
               {rashi.name}
@@ -144,7 +141,7 @@ export default function JyotishyaChakra({ className = "" }) {
               fontSize="14"
               textAnchor="middle"
               dominantBaseline="middle"
-              filter={`url(#textGlow-${uid})`}
+              
             >
               {planet.symbol}
             </text>
@@ -179,7 +176,7 @@ export default function JyotishyaChakra({ className = "" }) {
         fontFamily="Cormorant Garamond, serif"
         textAnchor="middle"
         dominantBaseline="middle"
-        filter={`url(#textGlow-${uid})`}
+        
       >
         ॐ
       </text>
@@ -190,10 +187,10 @@ export default function JyotishyaChakra({ className = "" }) {
       <line x1="38" y1={cy} x2="72" y2={cy} stroke="#ffd369" strokeWidth="2.5" />
       <line x1="488" y1={cy} x2="522" y2={cy} stroke="#ffd369" strokeWidth="2.5" />
 
-      <text x={cx} y="28" fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" filter={`url(#textGlow-${uid})`}>Lagna</text>
-      <text x={cx} y="542" fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" filter={`url(#textGlow-${uid})`}>7th</text>
-      <text x="28" y={cy + 4} fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" filter={`url(#textGlow-${uid})`}>4th</text>
-      <text x="532" y={cy + 4} fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" filter={`url(#textGlow-${uid})`}>10th</text>
+      <text x={cx} y="28" fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" >Lagna</text>
+      <text x={cx} y="542" fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" >7th</text>
+      <text x="28" y={cy + 4} fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" >4th</text>
+      <text x="532" y={cy + 4} fill="#ffd369" fontSize="11" fontWeight="600" textAnchor="middle" >10th</text>
     </svg>
   );
 }
